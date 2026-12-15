@@ -10,11 +10,11 @@ Nuestro objetivo es proporcionar una **base sólida y escalable** para futuras a
 
 ## 👥 Integrantes del Equipo
 
-| Nombre Completo               | Matrícula  | Perfil de GitHub |
-|-------------------------------|------------|------------------|
-| CELIZ MARTINEZ DANIEL         | 23030536   | celizd           |
-| RIVERA BARRERA PAUL           | 23030497   | ISMAELCervantes  |
-| ISMAEL CERVANTES CARRANZA     | 23030705   | paulrivera123    |
+| Nombre Completo               | Perfil de GitHub |
+|-------------------------------|------------------|
+| CELIZ MARTINEZ DANIEL         | celizd           |
+| RIVERA BARRERA PAUL           | ISMAELCervantes  |
+| ISMAEL CERVANTES CARRANZA     | paulrivera123    |
 
 ---
 
